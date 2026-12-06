@@ -189,39 +189,6 @@ empIds.add(1234);
 
 console.log(empIds);
 
-//Map =>  Map represents a collection of key-value pairs. 
-
+//Map =>  Map represents a collection of key-value pairs.
 let empDataMap = new Map();
-empDataMap.set("id", 1234);
-empDataMap.set("name", "Bharath");
-empDataMap.set("visa", false);
-
-console.log(empDataMap);
-
-//Date => Date represents a specific point in time.
-let currentDate = new Date();
-console.log(currentDate);
-
-//Get current date. 
-let date = currentDate.getDate();
-console.log(date);
-
-//Get current month.
-let month = currentDate.getMonth() + 1; // Months are zero-based
-console.log(month);
-
-//Get current year.
-let year = currentDate.getFullYear();
-console.log(year);
-
-//Get current hours.
-let hours = currentDate.getHours();
-console.log(hours);
-
-//Get current minutes.
-let minutes = currentDate.getMinutes();
-console.log(minutes);
-
-//Get current seconds.
-let seconds = currentDate.getSeconds();
-console.log(seconds);
+empDataMap.set("empID", 1234);
