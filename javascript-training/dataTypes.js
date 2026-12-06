@@ -192,3 +192,21 @@ console.log(empIds);
 //Map =>  Map represents a collection of key-value pairs.
 let empDataMap = new Map();
 empDataMap.set("empID", 1234);
+empDataMap.set("name", "Naalyn");
+empDataMap.set("visa", true);
+
+console.log(empDataMap);
+
+
+//Date => Date represents a specific point in time.
+let curDate = new Date();
+console.log(curDate);
+
+console.log(curDate.getDate());
+console.log(curDate.getMonth()+1);
+console.log(curDate.getFullYear());
+
+console.log(curDate.getHours());
+console.log(curDate.getMinutes());
+console.log(curDate.getSeconds());  
+
