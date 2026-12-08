@@ -1,5 +1,5 @@
 let customerName: string= "John Doe";
-let creditScore:number = 720;
+let creditScore:number = 750;
 let income: number = 55000.0;
 let isEmployed: boolean = true;
 let debtToIncomeRatio: number = 35.0;
@@ -14,7 +14,7 @@ function isEligibleForLoan(creditScore: number, income: number, isEmployed: bool
         console.log(`Loan will be approved for ${customerName} as the score is ${creditScore}`);
     }
  
-    else if(creditScore < 750 && creditScore > 650)
+    else if(creditScore <= 750 && creditScore >= 650)
         {
         console.log(`Loan will be approved for ${customerName} based on additional checks as the score is
         ${creditScore}`);
